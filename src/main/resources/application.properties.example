@@ -1,0 +1,6 @@
+# Box Integration Properties
+box.client-id=your-client-id
+box.client-secret=your-client-secret
+box.user-id=your-user-id
+box.root-folder-id=0
+box.developer-token=your-developer-token

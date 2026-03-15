@@ -1,0 +1,27 @@
+{"properties": [
+  {
+    "name": "box.client-secret",
+    "type": "java.lang.String",
+    "description": "A description for 'box.client-secret'"
+  },
+  {
+    "name": "box.client-id",
+    "type": "java.lang.String",
+    "description": "A description for 'box.client-id'"
+  },
+  {
+    "name": "box.user-id",
+    "type": "java.lang.String",
+    "description": "A description for 'box.user-id'"
+  },
+  {
+    "name": "box.root-folder-id",
+    "type": "java.lang.String",
+    "description": "A description for 'box.root-folder-id'"
+  },
+  {
+    "name": "box.developer-token",
+    "type": "java.lang.String",
+    "description": "A description for 'box.developer-token'"
+  }
+]}
